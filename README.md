@@ -25,7 +25,7 @@ Mi meta es encontrar un entorno donde pueda aportar mi bagaje en optimización d
 
 ## 🛠️ Tecnologías y Metodologías
 
-- **Lenguajes & Frameworks:** C# · .NET · ASP.NET · SQL (PL/SQL) · Java · Python · C · AL · C/SIDE
+- **Lenguajes & Frameworks:** C# · .NET · ASP.NET · SQL (PL/SQL) · Java · Python · C · AL · C/SIDE · HTML · CSS
 - **Bases de Datos & ORMs:** SQL Server · MySQL · JPA · Hibernate · Entity Framework · LINQ · ADO.NET
 - **Entornos & Herramientas:** Git · GitHub · Docker · Linux
 - **Metodologías & Diseño:** Metodologías Lean · Scrum / Ágil · Diagramas UML · Patrones de diseño · Clean Architecture
