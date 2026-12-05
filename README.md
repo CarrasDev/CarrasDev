@@ -1,10 +1,3 @@
-<div align="center">
-<h1 align="center">Hola, soy Daniel Carrasco 👋</h1>
-<img src="assets/header.png" width="1000"/>
-</div>
-
-
-
 ## 👨‍💻 Sobre mí
 
 **Desarrollador de Software en pleno crecimiento, enfocado en Backend (.NET / C#)** e integración de sistemas. Mi perfil combina una mentalidad analítica y estructurada con una madurez profesional diferencial: tras **15 años optimizando procesos logísticos globales** bajo metodologías Lean en el sector automotriz, decidí pivotar mi carrera hacia el desarrollo tecnológico. 
